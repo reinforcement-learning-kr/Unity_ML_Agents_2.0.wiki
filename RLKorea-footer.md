@@ -1,0 +1,1 @@
+본 프로젝트는 강화학습 관련 페이스북 페이지 [Reinforcement Learning Korea](https://www.facebook.com/groups/ReinforcementLearningKR/)에서 진행한 프로젝트 입니다. 
